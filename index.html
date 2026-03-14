@@ -25,7 +25,31 @@
         step="1"
       />
 
-      <div class="beat-indicator" id="beatIndicator" aria-live="polite">•</div>
+      <label for="timeSignature" class="label">Time Signature</label>
+      <select id="timeSignature">
+        <option value="2/4">2/4</option>
+        <option value="3/4">3/4</option>
+        <option value="4/4" selected>4/4</option>
+        <option value="5/4">5/4</option>
+        <option value="6/8">6/8</option>
+        <option value="7/8">7/8</option>
+        <option value="9/8">9/8</option>
+        <option value="12/8">12/8</option>
+        <option value="custom">Custom</option>
+      </select>
+
+      <div id="customSignature" class="custom-signature hidden">
+        <input id="signatureNumerator" type="number" min="1" max="24" value="4" />
+        <span>/</span>
+        <select id="signatureDenominator">
+          <option value="2">2</option>
+          <option value="4" selected>4</option>
+          <option value="8">8</option>
+          <option value="16">16</option>
+        </select>
+      </div>
+
+      <div class="beat-dots" id="beatDots" aria-live="polite"></div>
 
       <button id="toggleButton" type="button">Start</button>
     </main>

@@ -3,9 +3,11 @@ const path = require('path');
 
 function createWindow() {
   const mainWindow = new BrowserWindow({
-    width: 420,
-    height: 320,
-    resizable: false,
+    width: 480,
+    height: 560,
+    minWidth: 420,
+    minHeight: 520,
+    resizable: true,
     webPreferences: {
       contextIsolation: true,
       nodeIntegration: false
