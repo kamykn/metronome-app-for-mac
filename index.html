@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metronome</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Metronome</h1>
+
+      <div class="tempo-display">
+        <span id="bpmValue">120</span>
+        <span>BPM</span>
+      </div>
+
+      <label for="bpmSlider" class="label">Tempo (50 - 240)</label>
+      <input
+        id="bpmSlider"
+        type="range"
+        min="50"
+        max="240"
+        value="120"
+        step="1"
+      />
+
+      <div class="beat-indicator" id="beatIndicator" aria-live="polite">•</div>
+
+      <button id="toggleButton" type="button">Start</button>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>

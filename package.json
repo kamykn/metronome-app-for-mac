@@ -1,0 +1,17 @@
+{
+  "name": "metronome-app-for-mac",
+  "version": "1.0.0",
+  "description": "Electron metronome app with real-time BPM changes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "metronome"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^37.0.0"
+  }
+}
