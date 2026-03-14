@@ -81,7 +81,7 @@ async function start() {
   beatCount = 0;
   toggleButton.textContent = 'Stop';
 
-  // Start直後に1拍目を鳴らす
+  // Play the first beat immediately after pressing Start.
   tick();
 }
 
@@ -110,7 +110,7 @@ bpmSlider.addEventListener('input', () => {
 
   bpm = newBpm;
 
-  // 現在の拍の進行率は維持しつつ、新BPMで次の拍までの残り時間を再計算
+  // Keep the current beat progress and recalculate time to next beat with the new BPM.
   const newInterval = intervalMsFromBpm(bpm);
   const remaining = (1 - progress) * newInterval;
   scheduleNext(remaining);

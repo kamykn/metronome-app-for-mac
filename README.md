@@ -1,12 +1,13 @@
 # Metronome App for Mac (Electron)
 
-Electron ベースのシンプルなメトロノームです。
+A simple metronome app built with Electron.
+This app was coded using Codex.
 
 ## Features
 
-- BPM スライダー: `50 - 240`
-- 再生中でも BPM 変更を拍の途中から反映
-- 4拍ごとのアクセント
+- BPM slider: `50 - 240`
+- BPM changes are reflected immediately, even mid-beat while playing
+- Accent click every 4 beats
 
 ## Setup
 
